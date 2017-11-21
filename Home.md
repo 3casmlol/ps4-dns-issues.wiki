@@ -1,0 +1,2 @@
+Welcome to the ps4-dns-issues wiki!
+[Ps4 related issues](https://ps4dns.com/ps4-help/) are here in this GitHub directory where user can see all the related errors related to ps4 DNS.The error may be small or big but the solution to most of the are all thee same and can be solved easily. Ps4 is a commonly used console all over the world and can be used for entertainment things all over the world. It has very good scope in the international market and is used by many people and is [sometimes buggy as well](https://ps4dns.com/ps4-dns/). Ps4 games are expensivees s well.
